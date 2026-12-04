@@ -36,6 +36,7 @@ loadEnvFile("../skyspot/backend/.env", new Set(["PORT"]));
 
 const app = express();
 app.use(express.json({ limit: "1mb" }));
+app.get("/press", (req, res) => res.sendFile("press.html", { root: "public" }));
 app.use(express.static("public"));
 app.use("/assets", express.static("assets"));
 
