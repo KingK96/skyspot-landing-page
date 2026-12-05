@@ -5,6 +5,9 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>SkySpot - Predict your airport journey.</title>
 
+  <link rel="stylesheet" href="/site-nav.css">
+  <script src="/site-nav.js" defer></script>
+
   <style>
     :root{
       --navy:#07101F;
@@ -45,89 +48,6 @@
       text-transform:uppercase;
     }
 
-    .nav{
-      position:sticky;
-      top:0;
-      z-index:20;
-      background:rgba(7,16,31,.78);
-      backdrop-filter:blur(18px);
-      border-bottom:1px solid var(--line);
-    }
-
-    .nav-inner{
-      width:min(1160px, calc(100% - 36px));
-      height:72px;
-      margin:0 auto;
-      display:flex;
-      align-items:center;
-      justify-content:space-between;
-      gap:24px;
-    }
-
-    .brand{
-      display:flex;
-      align-items:center;
-      gap:12px;
-      text-decoration:none;
-      font-weight:850;
-    }
-
-    .brand img{
-      width:38px;
-      height:38px;
-      border-radius:10px;
-      box-shadow:0 12px 34px rgba(56,184,196,.26);
-    }
-
-    .nav-links{
-      display:flex;
-      align-items:center;
-      gap:26px;
-      color:rgba(245,248,255,.72);
-      font-size:14px;
-      font-weight:700;
-    }
-
-    .nav-links a{
-      text-decoration:none;
-      transition:color .2s ease;
-    }
-
-    .nav-links a:hover{ color:var(--text); }
-
-    .nav-actions{
-      display:flex;
-      align-items:center;
-      gap:12px;
-    }
-
-    .social-icon{
-      width:42px;
-      height:42px;
-      display:inline-flex;
-      align-items:center;
-      justify-content:center;
-      border-radius:50%;
-      color:var(--text);
-      background:rgba(255,255,255,.06);
-      border:1px solid rgba(255,255,255,.14);
-      text-decoration:none;
-      transition:transform .2s ease, background .2s ease, border-color .2s ease;
-    }
-
-    .social-icon:hover{
-      transform:translateY(-2px);
-      background:rgba(56,184,196,.12);
-      border-color:rgba(56,184,196,.34);
-    }
-
-    .social-icon svg{
-      width:19px;
-      height:19px;
-      display:block;
-    }
-
-    .nav-cta,
     .btn-primary{
       display:inline-flex;
       align-items:center;
@@ -141,11 +61,9 @@
       transition:transform .2s ease, box-shadow .2s ease;
     }
 
-    .nav-cta{ padding:12px 18px; font-size:14px; }
     .btn-primary{ padding:16px 22px; }
 
-    .btn-primary:hover,
-    .nav-cta:hover{
+    .btn-primary:hover{
       transform:translateY(-2px);
       box-shadow:0 22px 58px rgba(56,184,196,.34);
     }
@@ -167,18 +85,6 @@
     .btn-secondary:hover{
       background:rgba(255,255,255,.10);
       transform:translateY(-2px);
-    }
-
-    .mobile-menu{
-      display:none;
-      border:1px solid rgba(255,255,255,.14);
-      border-radius:999px;
-      background:rgba(255,255,255,.06);
-      color:var(--muted);
-      padding:10px 14px;
-      font-size:13px;
-      font-weight:800;
-      cursor:pointer;
     }
 
     .hero{
@@ -842,24 +748,6 @@
     .ss-quick-replies button{ background:#fff; border:1px solid rgba(255,255,255,.25); border-radius:20px; padding:6px 12px; font-size:13px; cursor:pointer; }
 
     @media (max-width:920px){
-      .nav-inner{ position:relative; }
-      .nav-links{
-        position:absolute;
-        top:64px;
-        left:0;
-        right:0;
-        display:none;
-        flex-direction:column;
-        align-items:flex-start;
-        gap:14px;
-        padding:18px;
-        border:1px solid var(--line);
-        border-radius:18px;
-        background:rgba(7,16,31,.96);
-        box-shadow:0 24px 70px rgba(0,0,0,.36);
-      }
-      .nav-links.is-open{ display:flex; }
-      .mobile-menu{ display:block; }
       .hero-inner,.demo-experience,.flow-grid,.why-grid,.travel-card,.intern-grid{ grid-template-columns:1fr; }
       .hero{ padding-top:60px; }
       .mockup-wrap{ min-height:500px; padding-top:0; }
@@ -873,10 +761,6 @@
 
     @media (max-width:640px){
       .announce{ font-size:10px; line-height:1.5; }
-      .nav-inner{ height:64px; }
-      .nav-actions{ gap:8px; }
-      .nav-cta{ display:none; }
-      .social-icon{ width:38px; height:38px; }
       .hero-inner,.section-inner{ width:min(100% - 28px, 1160px); }
       .hero-copy-block{ text-align:center; }
       .hero-copy{ margin-left:auto; margin-right:auto; }
@@ -908,7 +792,7 @@
 <body>
   <div class="announce">Currently live in beta across: ATL, LAX, BWI, DCA, ORD, DFW, JFK, IAH and SFO.</div>
 
-  <nav class="nav">
+  <nav class="nav" aria-label="Primary">
     <div class="nav-inner">
       <a class="brand" href="#">
         <img src="/skyspot-logo.png" alt="SkySpot logo">
@@ -919,6 +803,7 @@
         <a href="#about">About</a>
         <a href="#airports">Airports</a>
         <a href="#internship">Internship</a>
+        <a href="/press">Press &amp; Media</a>
       </div>
       <div class="nav-actions">
         <a class="social-icon" href="https://www.instagram.com/skyspotapp?igsi=MXU1enQxcHN5YzJ0aw%3D%3D&amp;utm_source=qr" target="_blank" rel="noopener noreferrer" aria-label="Follow SkySpot on Instagram">
@@ -1250,9 +1135,6 @@
     const input = document.getElementById("ssChatInput");
     const sendBtn = document.getElementById("ssChatSend");
     const clearBtn = document.getElementById("ssClear");
-    const navToggle = document.getElementById("navToggle");
-    const navLinks = document.getElementById("navLinks");
-
     let expected = null;
     let messages = [];
     let isSending = false;
@@ -1393,17 +1275,6 @@
     sendBtn.addEventListener("click", send);
     input.addEventListener("keydown", (e) => { if(e.key === "Enter") send(); });
 
-    navToggle.addEventListener("click", () => {
-      const isOpen = navLinks.classList.toggle("is-open");
-      navToggle.setAttribute("aria-expanded", String(isOpen));
-    });
-
-    navLinks.querySelectorAll("a").forEach((link) => {
-      link.addEventListener("click", () => {
-        navLinks.classList.remove("is-open");
-        navToggle.setAttribute("aria-expanded", "false");
-      });
-    });
   </script>
 </body>
 </html>

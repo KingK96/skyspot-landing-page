@@ -14,15 +14,35 @@
   <meta property="og:image" content="https://skyspotapp.com/skyspot-logo.png">
   <meta property="og:image:alt" content="SkySpot logo">
   <link rel="stylesheet" href="/press.css">
+  <link rel="stylesheet" href="/site-nav.css">
+  <script src="/site-nav.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <nav class="wrap header-inner" aria-label="Primary">
-      <a class="brand" href="/"><img src="/skyspot-logo.png" width="36" height="36" alt="">SkySpot</a>
-      <a href="#contact">Media contact</a>
-    </nav>
-  </header>
+  <nav class="nav" aria-label="Primary">
+    <div class="nav-inner">
+      <a class="brand" href="/">
+        <img src="/skyspot-logo.png" alt="SkySpot logo">
+        <span>SkySpot</span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="/#demo">How It Works</a>
+        <a href="/#about">About</a>
+        <a href="/#airports">Airports</a>
+        <a href="/#internship">Internship</a>
+        <a href="/press" aria-current="page">Press &amp; Media</a>
+      </div>
+      <div class="nav-actions">
+        <a class="social-icon" href="https://www.instagram.com/skyspotapp?igsi=MXU1enQxcHN5YzJ0aw%3D%3D&amp;utm_source=qr" target="_blank" rel="noopener noreferrer" aria-label="Follow SkySpot on Instagram">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="currentColor" d="M7.8 2h8.4A5.81 5.81 0 0 1 22 7.8v8.4a5.81 5.81 0 0 1-5.8 5.8H7.8A5.81 5.81 0 0 1 2 16.2V7.8A5.81 5.81 0 0 1 7.8 2Zm0 2A3.81 3.81 0 0 0 4 7.8v8.4A3.81 3.81 0 0 0 7.8 20h8.4a3.81 3.81 0 0 0 3.8-3.8V7.8A3.81 3.81 0 0 0 16.2 4H7.8Zm8.68 2.38a1.14 1.14 0 1 1 0 2.28 1.14 1.14 0 0 1 0-2.28ZM12 7.15A4.85 4.85 0 1 1 12 16.85 4.85 4.85 0 0 1 12 7.15Zm0 2A2.85 2.85 0 1 0 12 14.85 2.85 2.85 0 0 0 12 9.15Z"></path>
+          </svg>
+        </a>
+        <a class="nav-cta" href="https://testflight.apple.com/join/kj3hCPzn">Join Beta</a>
+      </div>
+      <button class="mobile-menu" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks">Menu</button>
+    </div>
+  </nav>
   <main id="main">
     <section class="hero" aria-labelledby="page-title">
       <div class="wrap">

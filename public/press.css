@@ -8,6 +8,9 @@
   --teal: #38b8c4;
   --bright: #68e1eb;
   --line: #263349;
+  --text: var(--white);
+  --cyan: var(--teal);
+  --cyan-2: #19d3e4;
   font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", sans-serif;
   background: var(--navy);
   color: var(--white);
@@ -32,12 +35,15 @@ h3 { font-size: 1.25rem; line-height: 1.26; }
   padding: .65rem 1rem;
   background: var(--white);
   color: var(--navy);
-  z-index: 1;
+  z-index: 21;
 }
 .skip-link:focus { transform: none; }
 
-.site-header, .site-footer { background: var(--deep); }
-.site-header { border-bottom: 1px solid var(--line); }
+.site-footer { background: var(--deep); }
+.nav a { color: inherit; }
+.nav .nav-cta { color: var(--navy); }
+.nav { line-height: normal; }
+#main, #resources, #contact { scroll-margin-top: 5rem; }
 .site-footer { border-top: 1px solid var(--line); color: var(--muted); }
 .header-inner {
   min-height: 4.5rem;
@@ -49,16 +55,6 @@ h3 { font-size: 1.25rem; line-height: 1.26; }
   gap: .5rem 1.25rem;
 }
 .header-inner a { color: var(--white); }
-.brand {
-  display: inline-flex;
-  gap: .6rem;
-  align-items: center;
-  font-size: 1.25rem;
-  font-weight: 800;
-  text-decoration: none;
-}
-.brand img { border-radius: .5rem; }
-
 .hero {
   padding-block: clamp(4rem, 10vw, 9rem);
   background: radial-gradient(ellipse at 90% 0%, #103c50, transparent 65%), var(--navy);
