@@ -515,23 +515,6 @@
       color:var(--muted);
     }
 
-    .intern-section{ padding:86px 0; background:var(--soft); color:var(--ink); }
-    .intern-grid{ display:grid; grid-template-columns:minmax(0,1fr) minmax(300px,420px); gap:24px; align-items:start; }
-    .intern-panel,.intern-apply{ border-radius:22px; background:#fff; border:1px solid rgba(7,16,31,.08); padding:26px; box-shadow:0 18px 44px rgba(7,16,31,.08); }
-    .intern-pills{ display:flex; flex-wrap:wrap; gap:10px; margin:18px 0 26px; }
-    .intern-pill{ border-radius:999px; background:rgba(56,184,196,.12); color:#0E7180; padding:9px 14px; font-size:13px; font-weight:850; }
-    .intern-list{ display:grid; gap:10px; margin:16px 0 0; padding:0; list-style:none; color:#475569; line-height:1.45; }
-    .intern-list li::before{ content:""; display:inline-block; width:7px; height:7px; margin-right:10px; border-radius:50%; background:var(--cyan); }
-    .intern-benefits{ display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:10px; margin-top:18px; }
-    .intern-benefit{ padding:12px; border-radius:14px; background:#EEF5F8; font-weight:800; }
-    .intern-limited{ margin-top:22px; border-radius:16px; background:#07101F; color:#fff; padding:15px 18px; font-weight:850; text-align:center; }
-    .intern-apply{ text-align:center; }
-    .intern-qr{ width:min(230px,70vw); height:auto; display:block; margin:18px auto; border-radius:14px; background:#fff; padding:10px; border:1px solid rgba(7,16,31,.10); }
-    .intern-note{ color:#64748B; line-height:1.5; margin:12px 0 0; }
-    .intern-cta,.intern-pdf{ display:flex; align-items:center; justify-content:center; width:100%; border-radius:999px; padding:14px 16px; text-decoration:none; font-weight:850; }
-    .intern-cta{ background:linear-gradient(135deg,var(--cyan-2),var(--cyan)); color:#06101F; }
-    .intern-pdf{ margin-top:10px; border:1px solid rgba(7,16,31,.12); color:#07101F; background:#F8FAFC; }
-
     .final-cta{
       text-align:center;
       background:radial-gradient(circle at 50% 0%, rgba(56,184,196,.22), transparent 34%), var(--deep);
@@ -578,7 +561,7 @@
     .hero-intro + .hero-copy{ margin-top:12px; }
     main, section[id]{ scroll-margin-top:84px; }
     :focus-visible{ outline:2px solid var(--cyan-2); outline-offset:4px; }
-    .soft :focus-visible,.intern-section :focus-visible{ outline-color:#0e7180; }
+    .soft :focus-visible{ outline-color:#0e7180; }
     .home-skip-link{
       position:absolute;
       z-index:21;
@@ -597,8 +580,8 @@
       gap:24px;
     }
     .story-grid article,.brand-purpose div{ border-top:1px solid var(--line); padding-top:16px; }
-    .story-grid h3,.brand-purpose dt,.roadmap-list dt{ margin:0; font-size:20px; font-weight:800; }
-    .story-grid p,.brand-purpose dd,.roadmap-list dd{ margin:8px 0 0; line-height:1.6; }
+    .story-grid h3,.brand-purpose dt{ margin:0; font-size:20px; font-weight:800; }
+    .story-grid p,.brand-purpose dd{ margin:8px 0 0; line-height:1.6; }
     .story-grid p,.brand-purpose dd{ color:var(--muted); }
     .brand-purpose{ margin:36px 0 0; }
     .story-list{
@@ -611,27 +594,13 @@
     }
     .story-list li::marker{ color:var(--cyan); }
     .story-list + .btn-primary{ margin-top:28px; }
-    .section-head .roadmap-label{ margin:0 0 12px; color:#0e7180; font-size:14px; font-weight:800; }
-    .roadmap-list{ max-width:920px; margin:0; }
-    .roadmap-list div{
-      display:grid;
-      grid-template-columns:minmax(0, 1fr) minmax(0, 2fr);
-      gap:8px 20px;
-      border-top:1px solid #cbd5e1;
-      padding:16px 0;
-    }
-    .roadmap-list dd{ margin:0; color:#475569; }
-    .roadmap-list dt span{
-      display:inline-block;
-      margin-left:4px;
-      color:#0e7180;
-      font-size:13px;
-      font-weight:800;
-    }
+    .section-head .preview-label{ margin:0 0 12px; color:#0e7180; font-size:14px; font-weight:800; }
+    .soft .story-grid article{ border-color:#cbd5e1; }
+    .soft .story-grid p{ color:#475569; }
     .final-cta .closing-tagline{ color:var(--text); font-weight:750; }
 
     @media (max-width:920px){
-      .hero-inner,.demo-experience,.intern-grid{ grid-template-columns:1fr; }
+      .hero-inner,.demo-experience{ grid-template-columns:1fr; }
       .hero{ padding-top:60px; }
       .mockup-wrap{ min-height:500px; padding-top:0; }
       .demo-steps{ max-width:620px; margin:0 auto; }
@@ -643,7 +612,6 @@
     }
 
     @media (max-width:640px){
-      .roadmap-list div{ grid-template-columns:1fr; }
       .announce{ font-size:10px; line-height:1.5; }
       .hero-inner,.section-inner{ width:min(100% - 28px, 1160px); }
       .hero-copy-block{ text-align:center; }
@@ -658,7 +626,7 @@
       .metric strong{ font-size:36px; }
       .demo-experience{ gap:26px; }
       .demo-step{ padding:20px 20px 20px 66px; }
-      .press-row,.intern-benefits{ grid-template-columns:1fr; }
+      .press-row{ grid-template-columns:1fr; }
       .ss-chat{ right:0; bottom:0; width:100vw; height:85vh; border-radius:18px 18px 0 0; }
     }
 
@@ -820,17 +788,24 @@
     <section class="soft story-section">
       <div class="section-inner">
         <div class="section-head">
-          <p class="roadmap-label">Product roadmap</p>
-          <h2>Your next journey is just the beginning.</h2>
-          <p>We’re building a future where your travel assistant anticipates your needs, helps you prepare for your journey and connects you with the services that make travel easier.</p>
+          <p class="preview-label">A look ahead</p>
+          <h2>Imagine an easier travel day.</h2>
+          <p>We’re exploring ways for SkySpot to help earlier in your journey, from the moment you start planning to the time you reach your gate.</p>
         </div>
-        <dl class="roadmap-list">
-          <div><dt>Intelligence <span>Exploring</span></dt><dd>Predictive recommendations, adaptive personalization and airport intelligence.</dd></div>
-          <div><dt>Planning <span>Exploring</span></dt><dd>Smart Trip Calendar, intelligent travel preparation and automated pre-trip tasks.</dd></div>
-          <div><dt>Assistance <span>Exploring</span></dt><dd>Proactive notifications, intelligent reminders and contextual travel guidance.</dd></div>
-          <div><dt>Wellness <span>Exploring</span></dt><dd>Travel-focused mindfulness, relaxation and wellness experiences.</dd></div>
-          <div><dt>Connectivity <span>Exploring</span></dt><dd>Digital travel experiences and connected travel services.</dd></div>
-        </dl>
+        <div class="story-grid">
+          <article>
+            <h3>Keep your trip plans together.</h3>
+            <p>Imagine seeing what’s coming up and what to get ready in one place, without piecing together notes and calendar entries.</p>
+          </article>
+          <article>
+            <h3>Get a heads-up when it matters.</h3>
+            <p>Picture a well-timed reminder when it’s time to prepare or when changing conditions might affect your airport trip.</p>
+          </article>
+          <article>
+            <h3>Find a calmer moment along the way.</h3>
+            <p>We’re looking at simple ways to unwind before boarding and make useful travel services easier to find when you need them.</p>
+          </article>
+        </div>
       </div>
     </section>
 
@@ -901,6 +876,7 @@
           <h2>Help shape the future of intelligent travel.</h2>
           <p>SkySpot Founding Members are part of our journey toward building a more intelligent, personalized and less stressful travel experience.</p>
         </div>
+        <a class="btn-primary" href="https://testflight.apple.com/join/kj3hCPzn">Join the Beta</a>
       </div>
     </section>
 
@@ -938,47 +914,6 @@
       </div>
     </section>
 
-    <section class="intern-section" id="internship">
-      <div class="section-inner">
-        <div class="section-head reveal">
-          <p class="eyebrow">Fall 2026 Internship</p>
-          <h2>Help build the public voice of SkySpot.</h2>
-          <p>SkySpot is recruiting 1-2 HBCU undergraduate students for a remote Social Media Marketing Internship.</p>
-        </div>
-        <div class="intern-pills reveal">
-          <span class="intern-pill">HBCU undergraduates</span>
-          <span class="intern-pill">College credit available</span>
-          <span class="intern-pill">Remote</span>
-          <span class="intern-pill">10-15 hours/week</span>
-        </div>
-        <div class="intern-grid reveal">
-          <div class="intern-panel">
-            <h3>What you will do</h3>
-            <ul class="intern-list">
-              <li>Create social media content, graphics, carousels, and short-form videos.</li>
-              <li>Build weekly content calendars and support product launch storytelling.</li>
-              <li>Help grow the SkySpot community through founder stories and conference marketing.</li>
-            </ul>
-            <h3 style="margin-top:24px;">What you will learn</h3>
-            <div class="intern-benefits">
-              <div class="intern-benefit">Startup marketing</div>
-              <div class="intern-benefit">Product marketing</div>
-              <div class="intern-benefit">Brand strategy</div>
-              <div class="intern-benefit">Growth analytics</div>
-            </div>
-            <div class="intern-limited">Only 1-2 interns will be selected for Fall 2026.</div>
-          </div>
-          <div class="intern-apply">
-            <h3>Apply to intern with SkySpot</h3>
-            <p class="intern-note">Submit your resume, optional portfolio, a short note on why you want to join SkySpot, and one creative social media idea.</p>
-            <img src="/intern-application-qr.png" alt="QR code for the SkySpot internship application" class="intern-qr">
-            <a class="intern-cta" href="https://forms.gle/54NrqM8KbGZiv5Rv9" target="_blank" rel="noopener noreferrer">Apply now</a>
-            <a class="intern-pdf" href="/skyspot-ai-travel-recruiting-brochure.pdf" download>Download internship brochure</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <section class="final-cta">
       <div class="section-inner reveal">
         <h2>Less uncertainty. More peace of mind.</h2>
@@ -996,7 +931,6 @@
     <div class="section-inner footer-inner">
       <span>SkySpot | Atlanta, GA | Your journey. Anticipated.</span>
       <a class="footer-press-link" href="#airports">Airports</a>
-      <a class="footer-press-link" href="#internship">Internship</a>
       <a class="footer-press-link" href="/press">Press &amp; Media</a>
       <a class="social-icon" href="https://www.instagram.com/skyspotapp?igsi=MXU1enQxcHN5YzJ0aw%3D%3D&amp;utm_source=qr" target="_blank" rel="noopener noreferrer" aria-label="Follow SkySpot on Instagram">
         <svg viewBox="0 0 24 24" aria-hidden="true">
