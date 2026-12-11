@@ -114,6 +114,11 @@
   cursor:pointer;
 }
 
+@media (max-width:1050px){
+  .nav-inner{ gap:16px; }
+  .nav-links{ gap:14px; }
+}
+
 @media (max-width:920px){
   .nav-inner{ position:relative; }
   .nav-links{
